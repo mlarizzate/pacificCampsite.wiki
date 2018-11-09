@@ -1,8 +1,8 @@
-1. Home
-2. StakeHolders
-3. Requeriments
-4. Solution Design
-5. Request and Responses
-6. Install and Setup
-7. Use Cases
-8. Error Messages
+1. [Home](https://github.com/mlarizzate/pacificCampsite/wiki)
+2. [StakeHolders](https://github.com/mlarizzate/pacificCampsite/wiki/Stakeholders)
+3. [Requeriments](https://github.com/mlarizzate/pacificCampsite/wiki/Requeriments)
+4. [Solution Design](https://github.com/mlarizzate/pacificCampsite/wiki/Solution-Design)
+5. [Request and Responses](https://github.com/mlarizzate/pacificCampsite/wiki/Request-and-Responses)
+6. [Install and Setup](https://github.com/mlarizzate/pacificCampsite/wiki/Install-and-Setup)
+7. [Use Cases](https://github.com/mlarizzate/pacificCampsite/wiki/Use-Cases)
+8. [Error Messages](https://github.com/mlarizzate/pacificCampsite/wiki/Error-Messages)
