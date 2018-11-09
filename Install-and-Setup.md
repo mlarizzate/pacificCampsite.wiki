@@ -12,4 +12,5 @@ PHPMyAdmin: http://www.phpmyadmin.co/
 
 ## References:
 [Kafka For Beginners Part1](https://www.cloudkarafka.com/blog/2016-11-30-part1-kafka-for-beginners-what-is-apache-kafka.html)
+
 [Kafka Free Account](https://www.cloudkarafka.com/plans.html)
