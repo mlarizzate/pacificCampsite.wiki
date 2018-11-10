@@ -14,3 +14,6 @@ PHPMyAdmin: http://www.phpmyadmin.co/
 [Kafka For Beginners Part1](https://www.cloudkarafka.com/blog/2016-11-30-part1-kafka-for-beginners-what-is-apache-kafka.html)
 
 [Kafka Free Account](https://www.cloudkarafka.com/plans.html)
+
+# Docker:
+[Install Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04)
