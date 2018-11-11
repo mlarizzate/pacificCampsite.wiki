@@ -7,4 +7,4 @@ Here you will find:
 5. Request and Responses
 6. Install and Setup
 7. Use Cases
-8. Error Messages
+8. Application Messages
