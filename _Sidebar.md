@@ -5,4 +5,4 @@
 5. [Request and Responses](https://github.com/mlarizzate/pacificCampsite/wiki/Request-and-Responses)
 6. [Install and Setup](https://github.com/mlarizzate/pacificCampsite/wiki/Install-and-Setup)
 7. [Use Cases](https://github.com/mlarizzate/pacificCampsite/wiki/Use-Cases)
-8. [Error Messages](https://github.com/mlarizzate/pacificCampsite/wiki/Error-Messages)
+8. [Application Messages](https://github.com/mlarizzate/pacificCampsite/wiki/Error-Messages)
