@@ -9,11 +9,10 @@ Allows to change User attribute values
 * Parameters:
 * Response:
 ## POST /remove
-* Parameters:
-* Response:
-## GET /feed
+Allows to deactivate a created User
 * Parameters:
 * Response:
 ## GET /get
+Returns the given ID User
 * Parameters:
 * Response:
