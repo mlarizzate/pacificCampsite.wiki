@@ -34,7 +34,7 @@ Allows to change the received reservation ID
 
 * Response:
 
-## GET/modify
+## GET /get
 
 Returns the reservation by received ID
 * Parameters:
