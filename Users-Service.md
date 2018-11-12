@@ -11,7 +11,7 @@ Creates a new User on the system.
 | country | false | where the user come from |
 * Response:
 
-## POST /modify
+## PUT /modify
 Allows to change User attribute values.
 Email Address and Fullname can't be changed.
 * Parameters:
@@ -21,7 +21,7 @@ Email Address and Fullname can't be changed.
 | id | true | unique identification in system |
 | country | false | where the user come from |
 * Response:
-## POST /remove
+## DELETE /remove
 Allows to deactivate a created User
 * Parameters:
 
