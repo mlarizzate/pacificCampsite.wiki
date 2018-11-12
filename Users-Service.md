@@ -1,6 +1,6 @@
 # Endpoints
 
-## POST /create
+## POST
 Creates a new User on the system.
 * Parameters:
 
@@ -11,7 +11,7 @@ Creates a new User on the system.
 | country | false | where the user come from |
 * Response:
 
-## PUT /modify
+## PUT
 Allows to change User attribute values.
 Email Address and Fullname can't be changed.
 * Parameters:
@@ -21,7 +21,8 @@ Email Address and Fullname can't be changed.
 | id | true | unique identification in system |
 | country | false | where the user come from |
 * Response:
-## DELETE /remove
+
+## DELETE
 Allows to deactivate a created User
 * Parameters:
 
@@ -30,7 +31,8 @@ Allows to deactivate a created User
 | ------- | ------ | ------ |
 | id | true | unique identification in system |
 * Response:
-## GET /get
+
+## GET
 Returns the given ID User
 * Parameters:
 
