@@ -30,7 +30,3 @@ Are used internally to provide some boiler plate work that has no business domai
 This is the access data layer.
 ## Database
 This is where the services data is stored.
-
-# Users Service
-
-# Reservations Service
