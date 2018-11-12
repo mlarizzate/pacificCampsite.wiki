@@ -23,6 +23,7 @@ There are the other responsabilites that the controller classes have:
 ## Manager
 These clasess know the business rules for each Service. Make business validations and process the requested data.
 
+This class works with a Strategy pattern to define the action for each endpoint.
 ## Service
 Are used internally to provide some boiler plate work that has no business domain meaning.
 ## Repository
