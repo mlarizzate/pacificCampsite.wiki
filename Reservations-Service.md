@@ -11,7 +11,7 @@ Checks the availability for the received range
 
 * Response:
 
-## GET /book
+## POST /book
 Books a place in the received Range for the received User.
 * Parameters:
 
@@ -19,6 +19,15 @@ Books a place in the received Range for the received User.
 | ------- | ------ | ------ |
 | dateFrom | true | Day in which the reservation starts |
 | dateTo | true | Day in which the reservation ends |
+| User | true | The User who is booking |
+
+## PUT /modify
+Allows to change the received reservation ID
+| Field | Mandatory | Description |
+| ------- | ------ | ------ |
+| id | true | the unique reservation identifier |
+| dateTo | false| Day in which the reservation ends |
+| dateFrom | false | Day in which the reservation starts |
 | User | true | User who request a place |
 
 * Response:
