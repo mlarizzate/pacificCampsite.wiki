@@ -30,7 +30,7 @@ Allows to change the received reservation ID
 | id | true | the unique reservation identifier |
 | dateTo | false| Day in which the reservation ends |
 | dateFrom | false | Day in which the reservation starts |
-| User | true | User who request a place |
+| User | true | User who requested a place |
 
 * Response:
 
@@ -42,5 +42,18 @@ Returns the reservation by received ID
 | Field | Mandatory | Description |
 | ------- | ------ | ------ |
 | id | true | the unique reservation identifier |
+
+* Response:
+
+
+## DELETE /cancel
+
+Removes the reservation by received ID
+* Parameters:
+
+| Field | Mandatory | Description |
+| ------- | ------ | ------ |
+| id | true | the unique reservation identifier |
+| User | true | User who requested a place |
 
 * Response:
