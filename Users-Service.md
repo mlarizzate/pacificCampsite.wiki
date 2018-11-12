@@ -15,6 +15,7 @@ Creates a new User on the system.
 Allows to change User attribute values.
 Email Address and Fullname can't be changed.
 * Parameters:
+
 | Field | Mandatory | Description |
 | ------- | ------ | ------ |
 | id | true | unique identification in system |
@@ -23,8 +24,18 @@ Email Address and Fullname can't be changed.
 ## POST /remove
 Allows to deactivate a created User
 * Parameters:
+
+
+| Field | Mandatory | Description |
+| ------- | ------ | ------ |
+| id | true | unique identification in system |
 * Response:
 ## GET /get
 Returns the given ID User
 * Parameters:
+
+
+| Field | Mandatory | Description |
+| ------- | ------ | ------ |
+| id | true | unique identification in system |
 * Response:
