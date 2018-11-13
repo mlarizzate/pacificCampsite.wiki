@@ -1,17 +1,6 @@
 # Endpoints
 
-## GET /availability
-Checks the availability for the received range
-* Parameters:
-
-| Field | Mandatory | Description |
-| ------- | ------ | ------ |
-| dateFrom | true | Day in which the reservation starts |
-| dateTo | true | Day in which the reservation ends |
-
-* Response:
-
-## POST /book
+## POST /reservations
 Books a place in the received Range for the received User.
 * Parameters:
 
@@ -21,7 +10,7 @@ Books a place in the received Range for the received User.
 | dateTo | true | Day in which the reservation ends |
 | User | true | The User who is booking |
 
-## PUT /modify
+## PUT /reservations
 Allows to change the received reservation ID
 * Parameters:
 
@@ -34,7 +23,7 @@ Allows to change the received reservation ID
 
 * Response:
 
-## GET /get
+## GET /reservations
 
 Returns the reservation by received ID
 * Parameters:
@@ -46,7 +35,7 @@ Returns the reservation by received ID
 * Response:
 
 
-## DELETE /cancel
+## DELETE /reservations
 
 Removes the reservation by received ID
 * Parameters:
@@ -55,5 +44,16 @@ Removes the reservation by received ID
 | ------- | ------ | ------ |
 | id | true | the unique reservation identifier |
 | User | true | User who requested a place |
+
+* Response:
+
+## GET /reservations/availability
+Checks the availability for the received range
+* Parameters:
+
+| Field | Mandatory | Description |
+| ------- | ------ | ------ |
+| dateFrom | true | Day in which the reservation starts |
+| dateTo | true | Day in which the reservation ends |
 
 * Response:
