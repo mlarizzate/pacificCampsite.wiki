@@ -9,8 +9,10 @@ Creates a new User on the system.
 | email | true | user email address |
 | fullName | true | User full name |
 | country | false | where the user come from |
-* Response:
-`User{id=0, emailAddress='null', fullName='null', country='null'}`
+* Success Response:
+`{ "error": false,"description": "New User Successfully created","campsiteBody": { "User": { "id": 7, "emailAddress": "email3@a.com", "fullName": "Test Fullname3", "country": null } } }`
+* Error Response:
+`{ true, "[Received User already exists]", { { 0, "email2@a.com", "Test Fullname2","country": null} } }`
 
 ## PUT
 Allows to change User attribute values.
@@ -21,7 +23,10 @@ Email Address and Fullname can't be changed.
 | ------- | ------ | ------ |
 | id | true | unique identification in system |
 | country | false | where the user come from |
-* Response:
+* Success Response:
+{ "error": false, "description": "User change successfully processed", "campsiteBody": { "User": { "id": 7, "emailAddress": "email3@a.com", "fullName": "Test Fullname3", "country": "Argentina" } } }
+* Error Response:
+`{ "error": true, "description": "[Expected ID Not found]", "campsiteBody": {}`}
 
 ## DELETE
 Allows to deactivate a created User
