@@ -1,6 +1,6 @@
 # Endpoints
 
-## POST
+## POST /users
 Creates a new User on the system.
 * Parameters:
 
@@ -21,7 +21,7 @@ Creates a new User on the system.
 
 `{ true, "[Received User already exists]", { { 0, "email2@a.com", "Test Fullname2","country": null} } }`
 
-## PUT
+## PUT /users
 Allows to change User attribute values.
 Email Address and Fullname can't be changed.
 * Parameters:
@@ -42,7 +42,7 @@ Email Address and Fullname can't be changed.
 
 `{ "error": true, "description": "[Expected ID Not found]", "campsiteBody": {}`}
 
-## DELETE
+## DELETE /users/{id}
 Allows to deactivate a created User
 * Parameters:
 
@@ -50,6 +50,11 @@ Allows to deactivate a created User
 | Field | Mandatory | Description |
 | ------- | ------ | ------ |
 | id | true | unique identification in system |
+
+* Valid Request
+
+`http://localhost:8080/users/9`
+
 * Success Response:
 
 `{"error": false, "description": "User successfully deleted", "campsiteBody": { "User": { "id": 9, "emailAddress": null, "fullName": null, "country": null } } }`
@@ -58,12 +63,22 @@ Allows to deactivate a created User
 
 `{ "error": true, "description": "[Received User does not exists]", "campsiteBody": {} }`
 
-## GET
+## GET /users/{id}
 Returns the given ID User
 * Parameters:
-
 
 | Field | Mandatory | Description |
 | ------- | ------ | ------ |
 | id | true | unique identification in system |
-* Response:
+
+* Valid Request
+
+`http://localhost:8080/users/10`
+
+* Success Response:
+
+`{ "error": false, "description": "User successfully found", "campsiteBody": { "User": { "id": 10, "emailAddress": "email3@a.com", "fullName": "Test Fullname3", "country": null } } }`
+
+* Error Response:
+
+`{ "error": true, "description": "[Received User does not exists]", "campsiteBody": {} }`
