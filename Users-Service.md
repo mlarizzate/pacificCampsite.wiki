@@ -10,6 +10,7 @@ Creates a new User on the system.
 | fullName | true | User full name |
 | country | false | where the user come from |
 * Response:
+`User{id=0, emailAddress='null', fullName='null', country='null'}`
 
 ## PUT
 Allows to change User attribute values.
