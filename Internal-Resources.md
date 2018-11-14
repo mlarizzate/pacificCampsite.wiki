@@ -1,3 +1,6 @@
+https://dzone.com/articles/how-use-spring-resttemplate-0
+
+
 https://elbauldelprogramador.com/buenas-practicas-para-el-diseno-de-una-api-restful-pragmatica/
 
 
