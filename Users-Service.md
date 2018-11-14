@@ -9,6 +9,11 @@ Creates a new User on the system.
 | email | true | user email address |
 | fullName | true | User full name |
 | country | false | where the user come from |
+
+* Valid Request:
+
+`{ "emailAddress": "email3@a.com", "fullName": "Test Fullname3" }`
+
 * Success Response:
 
 `{ "error": false,"description": "New User Successfully created","campsiteBody": { "User": { "id": 7, "emailAddress": "email3@a.com", "fullName": "Test Fullname3", "country": null } } }`
