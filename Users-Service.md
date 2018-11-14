@@ -32,6 +32,7 @@ Email Address and Fullname can't be changed.
 | country | false | where the user come from |
 
 * Valid Request:
+
 { "id": 7, "emailAddress": "email3@a.com", "fullName": "Test Fullname3", "country":"Argentina" }
 
 * Success Response:
