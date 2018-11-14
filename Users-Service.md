@@ -50,7 +50,13 @@ Allows to deactivate a created User
 | Field | Mandatory | Description |
 | ------- | ------ | ------ |
 | id | true | unique identification in system |
-* Response:
+* Success Response:
+
+`{"error": false, "description": "User successfully deleted", "campsiteBody": { "User": { "id": 9, "emailAddress": null, "fullName": null, "country": null } } }`
+
+* Error Response:
+
+`{ "error": true, "description": "[Received User does not exists]", "campsiteBody": {} }`
 
 ## GET
 Returns the given ID User
