@@ -1,19 +1,10 @@
-# Data Base
-* Host: sql10.freemysqlhosting.net
-* Port: 3306
-* DBName: sql10264795
-* User: sql10264795
-* Pass: w3g3rjEsWI
+# Campsite Users Module - Installation
+Maven can generates the jar file to run the module independently with the next cmd:
 
-## DB Tools:
-PHPMyAdmin: http://www.phpmyadmin.co/
+`mvn clean package`
 
-# Kafka:
+Once the Jar is generated, It can be runned with the next command:
 
-## References:
-[Kafka For Beginners Part1](https://www.cloudkarafka.com/blog/2016-11-30-part1-kafka-for-beginners-what-is-apache-kafka.html)
+`java -jar campsiteUsers-1.0-SNAPSHOT.jar`
 
-[Kafka Free Account](https://www.cloudkarafka.com/plans.html)
-
-# Docker:
-[Install Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04)
+This jar contains an embebed applications server that runs on por 8080. So it is not necessary any aditional action.
